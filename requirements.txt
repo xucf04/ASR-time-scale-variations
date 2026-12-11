@@ -1,0 +1,8 @@
+numpy
+scipy
+librosa
+soundfile
+pyarrow
+torch
+transformers
+jiwer
